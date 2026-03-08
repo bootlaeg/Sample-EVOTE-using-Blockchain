@@ -1,0 +1,49 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2026-03-07 23:56:13",
+        "voteData": "Genesis Block - Election Started",
+        "previousHash": "0",
+        "hash": "bde3263db0ba2d56c67d2abb0aaff8cb7aceaba835e7f9e5db4df71784ec95ad"
+    },
+    {
+        "index": 1,
+        "timestamp": "2026-03-07 23:56:19",
+        "voteData": {
+            "voter_id": "251611",
+            "candidate": "Candidate A"
+        },
+        "previousHash": "bde3263db0ba2d56c67d2abb0aaff8cb7aceaba835e7f9e5db4df71784ec95ad",
+        "hash": "a47e88f21632f024292ac7079a08537291ca8f65c9c4baf92fcd7e78f1ac8a76"
+    },
+    {
+        "index": 2,
+        "timestamp": "2026-03-08 00:05:14",
+        "voteData": {
+            "voter_id": "251611",
+            "candidate": "Candidate A"
+        },
+        "previousHash": "a47e88f21632f024292ac7079a08537291ca8f65c9c4baf92fcd7e78f1ac8a76",
+        "hash": "106833ab05447ba30a70499ce60d5d018733a6b99d25acc7bded590fcb55614e"
+    },
+    {
+        "index": 3,
+        "timestamp": "2026-03-08 00:05:24",
+        "voteData": {
+            "voter_id": "251611",
+            "candidate": "Candidate A"
+        },
+        "previousHash": "106833ab05447ba30a70499ce60d5d018733a6b99d25acc7bded590fcb55614e",
+        "hash": "b2aaa06b7a11d167fbf70acd3cf26d8951750a31bcdd13466e99ada7038511b2"
+    },
+    {
+        "index": 4,
+        "timestamp": "2026-03-08 00:06:04",
+        "voteData": {
+            "voter_id": "sdasd",
+            "candidate": "Candidate A"
+        },
+        "previousHash": "b2aaa06b7a11d167fbf70acd3cf26d8951750a31bcdd13466e99ada7038511b2",
+        "hash": "1ab8064d56b034a7a49c6861c53c296e31179d79156daa2e93bf22d0f9151e5e"
+    }
+]
